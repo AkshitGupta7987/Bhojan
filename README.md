@@ -1,7 +1,7 @@
 # List
 - [x] ~~soup~~
 - [x] ~~Taaji roti ghee lagi~~
-- [ ] Fried rice
+- [x] ~~Fried rice~~
 - [x] ~~Paneer chilly~~
 - [x] ~~Bhindi~~
 - [x] ~~Mangodi~~
